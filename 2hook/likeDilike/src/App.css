@@ -1,0 +1,87 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 350px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card h1 {
+  font-size: 25px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.card p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.counter {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.counter-box {
+  flex: 1;
+  padding: 18px 10px;
+  background: #f7f8fa;
+  border-radius: 12px;
+}
+
+.counter-box h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.like-btn {
+  background: #e8f8ee;
+  color: #16a34a;
+}
+
+.dislike-btn {
+  background: #feecec;
+  color: #dc2626;
+}
+
+.reset-btn {
+  width: 100%;
+  background: #222;
+  color: white;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
